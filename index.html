@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buz Pisti – Seans & Ayakkabı Numarası</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button id="btn-back" class="btn-back hidden" type="button" aria-label="Seanslara dön">&#8592; Seanslar</button>
+      <div class="title-wrap">
+        <h1>BUZ PİSTİ</h1>
+        <p id="subtitle">Seans seçiniz</p>
+      </div>
+      <span id="date-pill" class="date-pill"></span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ADIM 1: SEANS SEÇİMİ (4 satır x 3 sütun) -->
+    <section id="step-sessions" class="step">
+      <h2 class="step-title">1. Seans Seçin</h2>
+      <div id="session-grid" class="session-grid"></div>
+    </section>
+
+    <!-- ADIM 2: AYAKKABI NUMARASI (5 satır x 4 sütun) -->
+    <section id="step-sizes" class="step hidden">
+      <h2 class="step-title">2. Ayakkabı Numarası Seçin <span id="active-session-label" class="badge"></span></h2>
+      <div id="size-grid" class="size-grid"></div>
+      <div class="summary">
+        <span>Bu seansta verilen: <strong id="sum-given">0</strong></span>
+        <span>Seanstaki kişi: <strong id="sum-given">40</strong></span>
+        <span>Toplam kalan: <strong id="sum-left">0</strong></span>
+      </div>
+    </section>
+  </main>
+
+  <div id="backdrop" class="backdrop hidden"></div>
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
